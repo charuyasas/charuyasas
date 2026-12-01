@@ -15,8 +15,18 @@ jobs:
         with:
           github_user_name: charuyasas
           outputs: |
-            dist/snake.svg?color_snake=#be185d&color_dots=#ebedf0,#ddd6fe,#a78bfa,#7c3aed,#4c1d95
+            dist/snake.svg?color_snake=#be185d&color_dots=#eae5f8,#cfc2fb,#a78bfa,#7c3aed,#4c1d95
             dist/snake-dark.svg?color_snake=#f472b6&color_dots=#1b1530,#3b1f70,#6d28d9,#a78bfa,#ddd6fe
+      - name: Place the snake on a full-width panel
+        run: |
+          panel() {
+            grep -q 'viewBox="-16 -32 880 192" width="880" height="192"' "$1"
+            sed -i -e 's|viewBox="-16 -32 880 192" width="880" height="192"|viewBox="-16 -26 880 198" width="880" height="198" preserveAspectRatio="none"|' \
+              -e "s|</desc>|</desc><rect x=\"-15.25\" y=\"-25.25\" width=\"878.5\" height=\"196.5\" rx=\"19.5\" fill=\"$2\" stroke=\"$3\" stroke-width=\"1.5\"/>|" "$1"
+            grep -q "fill=\"$2\"" "$1"
+          }
+          panel dist/snake.svg '#f8f6ff' '#d5cbed'
+          panel dist/snake-dark.svg '#0b0716' '#3a304f'
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
