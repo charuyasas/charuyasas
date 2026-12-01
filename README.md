@@ -1,32 +1,22 @@
 <div align="center">
 
-<img width="100%" alt="Charitha Wickramasinghe" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7b2ff7,100:f107a3&height=200&section=header&text=Charitha%20Wickramasinghe&fontSize=42&fontColor=ffffff&fontAlignY=38" />
+<img width="100%" alt="One idea. Every screen. Charitha Wickramasinghe, Senior Software Developer." src="./assets/hero.svg" />
 
-<img alt="What I do" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F107A3&center=true&vCenter=true&width=600&lines=Full-stack+developer;PHP+%2B+Laravel+%2B+TypeScript;Building+products+people+use" />
+<br /><br />
 
-</div>
+<img width="256" alt="End to end. The part you see, and everything behind it." src="./assets/end-to-end.svg" />
+<img width="256" alt="Cross-platform. One product, at home on every device." src="./assets/cross-platform.svg" />
+<img width="256" alt="Built to evolve. Ready for launch day and what comes next." src="./assets/built-to-evolve.svg" />
 
-### 👋 About me
-- 🔭 Building **Paylance** and an **SMS gateway**
-- 🌱 Learning: _add something_
-- 📫 Contact: [LinkedIn](https://linkedin.com/in/YOUR-ID) · [Website](https://YOUR-SITE.com)
+<br /><br />
 
-### 🛠 Tech stack
-<img alt="PHP, Laravel, TypeScript, Git, GitHub" src="https://skillicons.dev/icons?i=php,laravel,ts,git,github" />
+<a href="https://www.linkedin.com/in/charitha-wickramasinghe/"><img width="230" alt="Let's build what's next. Connect on LinkedIn." src="./assets/linkedin.svg" /></a>
 
-### 🚀 Featured projects
-| Project | What it does | Stack |
-|---|---|---|
-| [Trimly](https://github.com/charuyasas/Trimly) | _one line_ | Laravel |
-| [cricket-live-score](https://github.com/charuyasas/cricket-live-score) | _one line_ | TypeScript |
-| [LaunchPad](https://github.com/charuyasas/LaunchPad) | _one line_ | PHP |
-
-### 📊 Activity
-<div align="center">
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=charuyasas&theme=radical&hide_border=true" />
+<br /><br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/charuyasas/charuyasas/output/snake-dark.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/charuyasas/charuyasas/output/snake.svg" />
+  <img width="100%" alt="Animated snake moving through my contribution graph" src="https://raw.githubusercontent.com/charuyasas/charuyasas/output/snake.svg" />
 </picture>
+
 </div>
